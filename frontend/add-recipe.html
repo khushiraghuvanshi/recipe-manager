@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Recipe</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Recipe Manager</a>
+  <div class="nav-links">
+    <a href="recipe-list.html">View Recipes</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Add a New Recipe</h1>
+
+  <form id="recipeForm" class="form-card">
+    <label>Recipe Title</label>
+    <input type="text" placeholder="Enter recipe name" />
+
+    <label>Category</label>
+    <select>
+      <option value="">Select category</option>
+      <option>Breakfast</option>
+      <option>Lunch</option>
+      <option>Dinner</option>
+      <option>Dessert</option>
+      <option>Snack</option>
+      <option>Drink</option>
+    </select>
+
+    <label>Preparation Steps</label>
+    <textarea rows="5" placeholder="Write the steps..." required></textarea>
+
+    <h3>Ingredients</h3>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+    <div class="ingredient-row">
+      <input type="text" placeholder="Ingredient name" />
+      <input type="text" placeholder="Qty" />
+      <input type="text" placeholder="Unit (g, ml, cups...)" />
+    </div>
+
+    <button type="add" id="addIngredientBtn" class="btn">Add Ingredient</button>
+    <button type="submit" class="btn">Save Recipe</button>
+    
+  </form>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/recipe-form.js"></script>
+
+</body>
+</html>
