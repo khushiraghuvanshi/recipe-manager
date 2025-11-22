@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "npm --prefix backend start"
+    "start": "cd backend-laravel && php artisan serve"
   },
   "dependencies": {
     "mysql2": "^3.15.3"
